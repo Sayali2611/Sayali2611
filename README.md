@@ -1,5 +1,5 @@
 
-<h1 align="center">Hey there! I'm Sayali Bhanage 👋</h1>
+<h1 align="center">Hi, I'm Sayali Bhanage 👋</h1>
 
 <h3 align="center">Software Developer | Full-Stack Development | Python & Machine Learning</h3>
 
@@ -8,176 +8,141 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FULL--STACK-Development-7C83FD?style=for-the-badge&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/PYTHON-_%26_MACHINE_LEARNING-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PROBLEM--SOLVING-6C63FF?style=for-the-badge&logo=thealgorithms&logoColor=white" />
+  <img src="https://img.shields.io/badge/MERN-Stack-7C83FD?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python_%26_ML-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
 ---
 
-<h2>👩🏻‍💻 A Little About Me</h2>
+### 👩🏻‍💻 About Me
 
 - 🎓 Final-year Computer Engineering student.
-- 💻 Interested in full-stack development and software engineering.
-- 🧠 Exploring machine learning through practical applications.
-- 🚀 Building projects that combine creativity, functionality and technology.
-- 🤝 Open to collaboration, internships and development opportunities.
+- 💻 Interested in Full-Stack Development and AI/ML.
+- 🚀 Building practical applications through hands-on projects.
+- 🌱 Continuously learning and exploring new technologies.
 
 ---
 
-<h2>💻 Tech Stack & Tools</h2>
+### 🛠️ Tech Stack
 
-<h3>🌐 Programming Languages</h3>
+**Languages**
+
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,html,css" />
 </p>
 
-<h3>🎨 Frontend Development</h3>
+**Frontend**
+
 <p>
   <img src="https://skillicons.dev/icons?i=react,html,css" />
 </p>
 
-<h3>⚙️ Backend Development</h3>
+**Backend**
+
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,flask" />
 </p>
 
-<h3>🗄️ Databases</h3>
+**Databases**
+
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,firebase,sqlite" />
 </p>
 
-<h3>🤖 AI & Machine Learning</h3>
+**AI & Machine Learning**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
 </p>
 
-<h3>🛠️ Development Tools</h3>
+**Tools**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode" />
 </p>
 
 ---
 
-<h2>🚀 Featured Projects</h2>
+### 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🌐 SWISH</h3>
-<h4>Campus Social Networking Platform</h4>
+**🌐 SWISH**
 
-A MERN-based platform designed to connect students, teachers and administrators within a college community.
+Campus Social Networking Platform
 
-**Key Features**
 - College email authentication
-- JWT-based authentication
-- Role-based access control
-- Separate student, teacher and admin roles
+- JWT authentication
+- Student, teacher and admin roles
 
-**Tech Stack**
+`MongoDB` `Express` `React` `Node.js`
 
-`MongoDB` `Express.js` `React` `Node.js` `JWT`
-
-<p>
-  <a href="https://swish-black.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</p>
+[Live Demo](https://swish-black.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
-<h3>📧 SpamGuard-AI</h3>
-<h4>Intelligent Email Spam Detection</h4>
+**📧 SpamGuard-AI**
 
-A Gmail-integrated application that uses machine learning to identify and classify spam and legitimate emails.
+Machine Learning Email Classifier
 
-**Key Features**
 - Gmail API integration
 - Spam and ham classification
-- Machine learning-based prediction
-- Containerized deployment
-
-**Tech Stack**
+- ML-based email analysis
 
 `Python` `Scikit-learn` `Gmail API` `Docker`
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-<h3>🤖 Query Verse AI</h3>
-<h4>Intelligent Query & Content Assistant</h4>
+**🤖 Query Verse AI**
 
-A multi-feature application that brings together different AI-powered tools in one platform.
+Multi-Feature Intelligent Assistant
 
-**Key Features**
-- Intelligent question answering
+- Question answering
 - Text summarization
-- Speech-to-text processing
-- Image-to-text processing
-- Multiple model integrations
+- Speech and image-to-text
 
-**Tech Stack**
+`Python` `Flask` `Firebase` `Groq`
 
-`Python` `Flask` `Firebase` `SQLite` `Groq` `Together AI`
-
-<p>
-  <a href="https://query-verse-ai.onrender.com/">
-    <img src="https://img.shields.io/badge/Live_Demo-6C63FF?style=for-the-badge&logo=render&logoColor=white" />
-  </a>
-</p>
+[Live Demo](https://query-verse-ai.onrender.com/)
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🫁 CureWise</h3>
-<h4>AI-Based Lung Disease Prediction</h4>
+**🫁 CureWise**
 
-A completed machine learning project focused on lung disease prediction using trained machine learning models.
+AI-Based Lung Disease Prediction
 
-**Key Focus**
-- Dataset processing
-- Machine learning model development
-- Prediction and classification
-- Model evaluation
-
-**Tech Stack**
+- Medical data processing
+- ML model development
+- Disease prediction
 
 `Python` `Machine Learning`
 
-<p>
-  <img src="https://img.shields.io/badge/Completed-16A085?style=for-the-badge" />
-</p>
+<sub>Completed Project</sub>
 
 </td>
 </tr>
-
 <tr>
-<td colspan="2" valign="top">
+<td colspan="2">
 
-<h3>❤️ CARDIOASSIST</h3>
-<h4>AI-Powered Cardiology Decision Support Platform</h4>
+**❤️ CARDIOASSIST**
 
-A doctor-facing platform designed to support cardiology workflows through ECG analysis, cardiac risk assessment and treatment support.
+AI-Powered Cardiology Decision Support
 
-**Key Features**
 - ECG image classification
 - Cardiac risk assessment
 - Grad-CAM visualizations
-- Diagnosis and treatment support
 
-**Tech Stack**
+`Python` `Flask` `PyTorch` `MongoDB`
 
-`Python` `Flask` `PyTorch` `ResNet50` `MongoDB` `Random Forest`
-
-<p>
-  <img src="https://img.shields.io/badge/Currently_In_Development-DA8B36?style=for-the-badge" />
-</p>
+<sub>Currently in development</sub>
 
 </td>
 </tr>
@@ -185,36 +150,32 @@ A doctor-facing platform designed to support cardiology workflows through ECG an
 
 ---
 
-<h2>🌱 Currently Exploring</h2>
+### 🌱 Currently Exploring
 
 - Advanced Full-Stack Development
 - Machine Learning Applications
-- Backend Architecture and API Development
-- Model Integration and Deployment
-- Building scalable software applications
+- Backend Development and API Integration
 
 ---
 
-<h2>📊 GitHub Statistics</h2>
+### 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sayali2611&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sayali2611&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="46%" src="https://github-readme-stats.vercel.app/api?username=Sayali2611&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="46%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sayali2611&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=Sayali2611&theme=tokyonight&hide_border=true" />
+  <img width="60%" src="https://streak-stats.demolab.com?user=Sayali2611&theme=tokyonight&hide_border=true" />
 </p>
 
-<h3 align="center">📈 Contribution Activity</h3>
-
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sayali2611&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true" />
+  <img width="85%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sayali2611&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true" />
 </p>
 
 ---
 
-<h2>🌐 Let's Connect</h2>
+### 🌐 Connect With Me
 
 <p align="center">
   <a href="https://github.com/Sayali2611">
@@ -225,8 +186,6 @@ A doctor-facing platform designed to support cardiology workflows through ECG an
   </a>
 </p>
 
-<h3 align="center">✨ Always Building. Always Learning. ✨</h3>
-
 <p align="center">
-  Thanks for visiting my profile!
+  <b>Thanks for visiting my profile! ✨</b>
 </p>

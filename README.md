@@ -1,83 +1,108 @@
 
 <h1 align="center">Hey there! I'm Sayali Bhanage 👋</h1>
 
-<h3 align="center">Software Developer | Full-Stack Development | AI & Machine Learning</h3>
+<h3 align="center">Software Developer | Full-Stack Development | Python & Machine Learning</h3>
 
 <p align="center">
   Building modern web applications and intelligent solutions through full-stack development and practical machine learning.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MERN-Stack-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Machine-Learning-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FULL--STACK-Development-7C83FD?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/PYTHON-_%26_MACHINE_LEARNING-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PROBLEM--SOLVING-6C63FF?style=for-the-badge&logo=thealgorithms&logoColor=white" />
 </p>
 
 ---
 
-### 👩🏻‍💻 A Little About Me
+<h2>👩🏻‍💻 A Little About Me</h2>
 
 - 🎓 Final-year Computer Engineering student.
-- 💻 Interested in Full-Stack Development and AI/ML.
-- 🚀 Building practical applications and exploring new technologies.
-- ⚙️ Enjoy working across frontend, backend and machine learning.
-- 🤝 Open to collaboration and development opportunities.
+- 💻 Interested in full-stack development and software engineering.
+- 🧠 Exploring machine learning through practical applications.
+- 🚀 Building projects that combine creativity, functionality and technology.
+- 🤝 Open to collaboration, internships and development opportunities.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+<h2>💻 Tech Stack & Tools</h2>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,express,mongodb,flask,firebase,git,github,docker,vscode&perline=7" />
+<h3>🌐 Programming Languages</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css" />
+</p>
+
+<h3>🎨 Frontend Development</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css" />
+</p>
+
+<h3>⚙️ Backend Development</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask" />
+</p>
+
+<h3>🗄️ Databases</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,firebase,sqlite" />
+</p>
+
+<h3>🤖 AI & Machine Learning</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn" />
+</p>
+
+<h3>🛠️ Development Tools</h3>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman" />
 </p>
 
 ---
 
-### 🚀 Featured Projects
+<h2>🚀 Featured Projects</h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🌐 SWISH</h3>
-<p align="center"><b>MERN Stack | Campus Social Platform</b></p>
+<h3>🌐 SWISH</h3>
+<h4>Campus Social Networking Platform</h4>
 
-A campus-focused social networking platform featuring:
+A MERN-based platform designed to connect students, teachers and administrators within a college community.
 
+**Key Features**
 - College email authentication
 - JWT-based authentication
-- Role-based access for students, teachers and admins
-- Interactive campus communication
+- Role-based access control
+- Separate student, teacher and admin roles
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
-</p>
+**Tech Stack**
 
-<p align="center">
-  <a href="https://swish-black.vercel.app/">Live Demo</a>
+`MongoDB` `Express.js` `React` `Node.js` `JWT`
+
+<p>
+  <a href="https://swish-black.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
 </p>
 
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center">📧 SpamGuard-AI</h3>
-<p align="center"><b>Python | Machine Learning</b></p>
+<h3>📧 SpamGuard-AI</h3>
+<h4>Intelligent Email Spam Detection</h4>
 
-An email classification application that:
+A Gmail-integrated application that uses machine learning to identify and classify spam and legitimate emails.
 
-- Connects with Gmail API
-- Classifies emails as Spam or Ham
-- Uses a machine learning classifier
-- Provides an email analysis workflow
+**Key Features**
+- Gmail API integration
+- Spam and ham classification
+- Machine learning-based prediction
+- Containerized deployment
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-</p>
+**Tech Stack**
+
+`Python` `Scikit-learn` `Gmail API` `Docker`
 
 </td>
 </tr>
@@ -85,43 +110,48 @@ An email classification application that:
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🤖 Query Verse AI</h3>
-<p align="center"><b>Python | Flask | AI Application</b></p>
+<h3>🤖 Query Verse AI</h3>
+<h4>Intelligent Query & Content Assistant</h4>
 
-A multi-feature intelligent assistant offering:
+A multi-feature application that brings together different AI-powered tools in one platform.
 
-- Question answering
+**Key Features**
+- Intelligent question answering
 - Text summarization
-- Speech-to-text
+- Speech-to-text processing
 - Image-to-text processing
-- Multiple AI model integrations
+- Multiple model integrations
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black" />
-</p>
+**Tech Stack**
 
-<p align="center">
-  <a href="https://query-verse-ai.onrender.com/">Live Demo</a>
+`Python` `Flask` `Firebase` `SQLite` `Groq` `Together AI`
+
+<p>
+  <a href="https://query-verse-ai.onrender.com/">
+    <img src="https://img.shields.io/badge/Live_Demo-6C63FF?style=for-the-badge&logo=render&logoColor=white" />
+  </a>
 </p>
 
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center">🫁 CureWise</h3>
-<p align="center"><b>Python | Machine Learning</b></p>
+<h3>🫁 CureWise</h3>
+<h4>AI-Based Lung Disease Prediction</h4>
 
-An AI-based lung disease prediction project featuring:
+A completed machine learning project focused on lung disease prediction using trained machine learning models.
 
-- Medical data processing
+**Key Focus**
+- Dataset processing
 - Machine learning model development
-- Disease prediction
-- Model-based analysis
+- Prediction and classification
+- Model evaluation
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Machine_Learning-8A2BE2?style=flat" />
+**Tech Stack**
+
+`Python` `Machine Learning`
+
+<p>
+  <img src="https://img.shields.io/badge/Completed-16A085?style=for-the-badge" />
 </p>
 
 </td>
@@ -130,25 +160,23 @@ An AI-based lung disease prediction project featuring:
 <tr>
 <td colspan="2" valign="top">
 
-<h3 align="center">❤️ CARDIOASSIST</h3>
-<p align="center"><b>Python | Deep Learning | Healthcare Technology</b></p>
+<h3>❤️ CARDIOASSIST</h3>
+<h4>AI-Powered Cardiology Decision Support Platform</h4>
 
-A doctor-facing cardiology decision-support platform currently in development.
+A doctor-facing platform designed to support cardiology workflows through ECG analysis, cardiac risk assessment and treatment support.
 
+**Key Features**
 - ECG image classification
 - Cardiac risk assessment
 - Grad-CAM visualizations
-- Diagnosis and treatment support features
+- Diagnosis and treatment support
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
-</p>
+**Tech Stack**
 
-<p align="center">
-  <img src="https://img.shields.io/badge-Status-In%20Progress-orange?style=flat" />
+`Python` `Flask` `PyTorch` `ResNet50` `MongoDB` `Random Forest`
+
+<p>
+  <img src="https://img.shields.io/badge/Currently_In_Development-DA8B36?style=for-the-badge" />
 </p>
 
 </td>
@@ -157,45 +185,48 @@ A doctor-facing cardiology decision-support platform currently in development.
 
 ---
 
-### 🌱 Currently Exploring
+<h2>🌱 Currently Exploring</h2>
 
 - Advanced Full-Stack Development
 - Machine Learning Applications
-- Backend Architecture & API Development
+- Backend Architecture and API Development
 - Model Integration and Deployment
+- Building scalable software applications
 
 ---
 
-### 📊 GitHub Statistics
+<h2>📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sayali2611&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sayali2611&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sayali2611&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sayali2611&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sayali2611&theme=tokyonight&hide_border=true" />
+  <img width="75%" src="https://streak-stats.demolab.com?user=Sayali2611&theme=tokyonight&hide_border=true" />
 </p>
 
+<h3 align="center">📈 Contribution Activity</h3>
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sayali2611&theme=tokyo-night&hide_border=true" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sayali2611&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true" />
 </p>
 
 ---
 
-### 🌐 Connect With Me
+<h2>🌐 Let's Connect</h2>
 
 <p align="center">
   <a href="https://github.com/Sayali2611">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/sayali-builds">
+  <a href="https://www.linkedin.com/in/sayali-bhanage-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
-<h3 align="center">✨ Thanks for visiting my profile! ✨</h3>
+<h3 align="center">✨ Always Building. Always Learning. ✨</h3>
 
 <p align="center">
-  <i>Always building. Always learning.</i>
+  Thanks for visiting my profile!
 </p>
